@@ -1,8 +1,8 @@
 ![Me hiking](wp-content/uploads/IMG_0890.jpg)
 
 I’m Wei Wen ([温](https://en.wiktionary.org/wiki/%E6%B8%A9)[伟](https://en.wiktionary.org/wiki/%E4%BC%9F)), an AI Research Scientist at Meta. 
-I tech lead building LLAMA and MUSE for personal super-intelligence in AI glasses.
-I have been working on distillation, multi-token predictions, diffusion LLMs, multimodal LLMs and LLM efficiency. 
+I tech lead building LLAMA and MUSE foundation models for personal agents in AI glasses and Muse app.
+I have been working on new reasoning methods, test-time scaling efficiency, multi-turn agents with tool use, diffusion LLMs, multimodal LLMs, and distillation. In non-LLM era, I worked on AutoML, neural architecture search, AI scalability and efficiency and recommender systems.
 I obtained my Ph.D. degree from Duke University. Before Meta, I work on Automated Machine Learning (AutoML) by reinforcement learning, efficient deep neural networks, and distributed deep learning at [Google Brain](https://ai.google/research/teams/brain) (now part of [Google DeepMind](https://www.deepmind.com/)), [Facebook AI](https://ai.facebook.com/), [Microsoft Research](https://www.microsoft.com/en-us/research/) and [HP Labs](https://www8.hp.com/us/en/hp-labs/index.html).
 
 [LinkedIn](https://www.linkedin.com/in/weiwenml), [Google Scholar](https://scholar.google.com/citations?user=JYD36ocAAAAJ&hl=en)
