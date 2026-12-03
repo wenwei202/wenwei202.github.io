@@ -12,7 +12,9 @@ I obtained my Ph.D. degree from Duke University. Before Meta, I work on Automate
 
 [Up-to-date at Google Scholar](https://scholar.google.com/citations?user=JYD36ocAAAAJ&hl=en)
 
-- W Zhang, L Wu, C Zhao, E Chang, M Zhuge, Z Liu, D Su, H Huang, J Chen, C Zhou, R Krishnamoorthi, V Chandra, M Elhoseiny, **W. Wen**, "dTRPO: Trajectory Reduction in Policy Optimization of Diffusion Large Language Models", **ICML**, 2026 \[[paper](https://arxiv.org/pdf/2603.18806)\] 
+- W Zhang, L Wu, C Zhao, E Chang, M Zhuge, Z Liu, D Su, H Huang, J Chen, C Zhou, R Krishnamoorthi, V Chandra, M Elhoseiny, **W. Wen**, "dTRPO: Trajectory Reduction in Policy Optimization of Diffusion Large Language Models", **ICML**, 2026 \[[paper](https://arxiv.org/pdf/2603.18806)\]
+- J. Hwang, X. Shen, E. Chang, C. Zhao, C. Zhou, S. Suri, Q. Qian, Z. Liu, L. Wu, Q. Wang, R. Krishnamoorthi, **W. Wen**, “Mid-Training Language Models on Raw Video”, preprint, 2026
+- Q. Wang, **W. Wen**, C. Zhou, S. Suri, Z. Liu, L. Wu, H. H. Li, Y. Chen, R. K., Q. Qian, “InteractiveWorld: A Verifiable Human-Centric Environment for Building Better Interactive MLLM Assistants”, preprint, 2026
 - C Zhu, S Suri, C Jose, M Oquab, M Szafraniec, **W. Wen**, Y Xiong, P Labatut, P Bojanowski, R Krishnamoorthi, V Chandra, “Efficient Universal Perception Encoder”, 2026, [[paper](https://arxiv.org/pdf/2603.22387)]
 - J Fei, J Chen, Z Liu, Y Xiong, C Zhou, **W Wen**, J Han, M Zhuge, S Suri, Q Qian, S Liu, L Wu, R Krishnamoorthi, V Chandra, M Elhoseiny, C Zhu, “Small Vision-Language Models are Smart Compressors for Long Video Understanding”, **ECCV**, 2026, [[paper](https://arxiv.org/pdf/2604.08120)]
 - S Liu, M Zhuge, C Zhao, J Chen, L Wu, Z Liu, C Zhu, Z Cai, C Zhou, H Liu, E Chang, S Suri, H Xu, Q Qian, **W. Wen**, B Varadarajan, Z Liu, H Xu, F Bordes, R Krishnamoorthi, B Ghanem, V Chandra, Y Xiong, “VideoAuto-R1: Video Auto Reasoning via Thinking Once, Answering Twice”, **CVPR**, 2026 [[paper](https://arxiv.org/pdf/2601.05175)]
